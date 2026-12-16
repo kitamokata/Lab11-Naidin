@@ -15,24 +15,24 @@
 
 
 
-int variant = 5;
-bool isPrime = true;
+// int variant = 5;
+// bool isPrime = true;
 
-if (variant < 2)
-{
-    Console.WriteLine("Номер варианта не является ни простым, ни составным");
-    return;
-}
+// if (variant < 2)
+// {
+//     Console.WriteLine("Номер варианта не является ни простым, ни составным");
+//     return;
+// }
 
-for (int divisor = 2; divisor < variant; divisor++)
-{
-    if (variant % divisor == 0)
-    {
-        isPrime = false;
-        break;
-    }
-}
-Console.WriteLine(isPrime ? "Номер варианта простой" : "Номер варианта составной");
+// for (int divisor = 2; divisor < variant; divisor++)
+// {
+//     if (variant % divisor == 0)
+//     {
+//         isPrime = false;
+//         break;
+//     }
+// }
+// Console.WriteLine(isPrime ? "Номер варианта простой" : "Номер варианта составной");
 
 
 
@@ -53,26 +53,26 @@ Console.WriteLine(isPrime ? "Номер варианта простой" : "Но
 
 
 
-// int[] groupIds = { 101, 104, 107, 104, 110 };
-// bool hasDuplicates = false;
+int[] groupIds = { 101, 104, 107, 104, 110 };
+bool hasDuplicates = false;
 
-// for (int i = 0; i < groupIds.Length; i++)
-// {
-//     for (int j = i + 1; j < groupIds.Length; j++)
-//     {
-//         if (groupIds[i] == groupIds[j])
-//         {
-//             Console.WriteLine($"Совпали номера зачётки: {groupIds[i]} и {groupIds[j]}");            
-//             hasDuplicates = true;
-//             break;
-//         }
-//     }
-// }
+for (int i = 0; i < groupIds.Length; i++)
+{
+    for (int j = i + 1; j < groupIds.Length; j++)
+    {
+        if (groupIds[i] == groupIds[j])
+        {
+            Console.WriteLine($"Совпали номера зачётки: {groupIds[i]} и {groupIds[j]}");            
+            hasDuplicates = true;
+            break;
+        }
+    }
+}
 
-// if (!hasDuplicates)
-// {
-//     Console.WriteLine("Все номера уникальны");
-// }
+if (!hasDuplicates)
+{
+    Console.WriteLine("Все номера уникальны");
+}
 
 
 
