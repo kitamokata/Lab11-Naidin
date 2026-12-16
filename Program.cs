@@ -53,26 +53,26 @@
 
 
 
-int[] groupIds = { 101, 104, 107, 104, 110 };
-bool hasDuplicates = false;
+// int[] groupIds = { 101, 104, 107, 104, 110 };
+// bool hasDuplicates = false;
 
-for (int i = 0; i < groupIds.Length; i++)
-{
-    for (int j = i + 1; j < groupIds.Length; j++)
-    {
-        if (groupIds[i] == groupIds[j])
-        {
-            Console.WriteLine($"Совпали номера зачётки: {groupIds[i]} и {groupIds[j]}");            
-            hasDuplicates = true;
-            break;
-        }
-    }
-}
+// for (int i = 0; i < groupIds.Length; i++)
+// {
+//     for (int j = i + 1; j < groupIds.Length; j++)
+//     {
+//         if (groupIds[i] == groupIds[j])
+//         {
+//             Console.WriteLine($"Совпали номера зачётки: {groupIds[i]} и {groupIds[j]}");            
+//             hasDuplicates = true;
+//             break;
+//         }
+//     }
+// }
 
-if (!hasDuplicates)
-{
-    Console.WriteLine("Все номера уникальны");
-}
+// if (!hasDuplicates)
+// {
+//     Console.WriteLine("Все номера уникальны");
+// }
 
 
 
@@ -135,3 +135,41 @@ if (!hasDuplicates)
 //         }
 //     }
 // }
+
+// Вариант 6
+
+// using System.Runtime.Serialization.Formatters;
+
+// int[] arr = { 1, 2, 4, 3, 5 };
+// bool sorted = true;
+
+// for (int i = 0; i < arr.Length - 1; i++)
+// {
+//     if (arr[i] > arr[i + 1])
+//     {
+//         sorted = false;
+//         break;
+//     }
+// }
+// Console.WriteLine(sorted ? "Отсортировано" : "Не отсортировано");
+
+// Вариант 8
+
+// int[] a = { 1, 2, 3, 4, 5 };
+// int[] b = { 5, 7, 8, 9, 0 };
+// bool count = false;
+// int number = 0;
+
+// for (int i = 0; i < a.Length && !count; i++)
+// {
+//     for (int j = 0; j < b.Length; j++)
+//     {
+//         if (a[i] == b[j])
+//         {
+//             count = true;
+//             number = a[i];
+//             break;
+//         }
+//     }
+// }
+// Console.WriteLine(count ? $"Общее число: {number}" : "Нет общих чисел");
